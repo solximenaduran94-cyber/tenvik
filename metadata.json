@@ -1,0 +1,6 @@
+{
+  "name": "MEGA repuestos",
+  "description": "Lista de precios de repuestos para celulares organizada por marca y modelo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
