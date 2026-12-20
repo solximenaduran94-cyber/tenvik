@@ -52,12 +52,6 @@ export interface WhatsAppAgent {
 
 export const WHATSAPP_AGENTS: WhatsAppAgent[] = [
   {
-    id: 'gustavo',
-    name: 'Agente Gustavo',
-    displayPhone: '11 3699-6959',
-    waNumber: '5491136996959',
-  },
-  {
     id: 'jimena',
     name: 'Agente Jimena',
     displayPhone: '11 7356-8300',

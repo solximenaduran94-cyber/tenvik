@@ -422,7 +422,7 @@ function ShippingMapInner({
         if (!cancelled) {
           onLocateCustomPlace(
             null,
-            'No se pudo ubicar en el mapa ahora; consultá el costo directo con nuestros agentes.'
+            'No se pudo ubicar en el mapa ahora; consultá el costo directo con Agente Jimena.'
           );
         }
       }
@@ -596,7 +596,7 @@ function ShippingMapInner({
                 {customPin.label}
               </p>
               <p className="text-[11px] text-slate-600 mt-0.5 leading-snug">
-                Consultá el costo de envío por WhatsApp con nuestros agentes.
+                Consultá el costo de envío por WhatsApp con Agente Jimena.
               </p>
             </div>
           </InfoWindow>
@@ -785,7 +785,7 @@ export function ShippingZoneMap({ quotaExceeded }: ShippingZoneMapProps) {
           <div className="p-4 sm:p-5 space-y-4 flex-1 flex flex-col justify-between">
             <div className="space-y-3">
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Si tu taller o domicilio está fuera de las zonas gratuitas, escribí tu localidad o barrio y consultá el costo exacto al instante con nuestros agentes.
+                Si tu taller o domicilio está fuera de las zonas gratuitas, escribí tu localidad o barrio y consultá el costo exacto al instante con Agente Jimena.
               </p>
 
               <div className="space-y-2">
@@ -871,7 +871,7 @@ export function ShippingZoneMap({ quotaExceeded }: ShippingZoneMapProps) {
               <p className="text-xs font-bold text-[#0B1319]">
                 Consultar costo de envío por WhatsApp:
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <div className="grid grid-cols-1 gap-2">
                 {WHATSAPP_AGENTS.map((agent) => (
                   <a
                     key={agent.id}

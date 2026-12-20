@@ -300,8 +300,8 @@ export default function App() {
                   </button>
                 </div>
 
-                {/* Two WhatsApp Agents */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {/* WhatsApp Agent */}
+                <div className="grid grid-cols-1 gap-2.5">
                   {WHATSAPP_AGENTS.map((agent) => (
                     <a
                       key={agent.id}

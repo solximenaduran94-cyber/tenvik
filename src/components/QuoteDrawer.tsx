@@ -122,7 +122,7 @@ export function QuoteDrawer({
                 Todavía no agregaste repuestos
               </p>
               <p className="mt-1 text-xs text-slate-500 max-w-xs mx-auto">
-                Tocá el botón + en cualquier repuesto para armar tu presupuesto y enviarlo por WhatsApp a nuestros agentes.
+                Tocá el botón + en cualquier repuesto para armar tu presupuesto y enviarlo por WhatsApp a Agente Jimena.
               </p>
               <div className="mt-5 grid grid-cols-1 gap-2 max-w-xs mx-auto">
                 {WHATSAPP_AGENTS.map((agent) => (
@@ -214,7 +214,7 @@ export function QuoteDrawer({
               )}
             </button>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div className="grid grid-cols-1 gap-2">
               {WHATSAPP_AGENTS.map((agent) => (
                 <a
                   key={agent.id}
